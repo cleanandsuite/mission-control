@@ -30,7 +30,7 @@
         }
       ],
       "priority": "high",
-      "executionCount": 0,
+      "executionCount": 1,
       "createdAt": "2026-01-15T09:00:00Z"
     },
     {
@@ -439,6 +439,38 @@
       "priority": "medium",
       "createdAt": "2026-05-15T03:59:18.817Z",
       "createdFromTemplate": "task_p02"
+    },
+    {
+      "id": "task_1778817563989",
+      "title": "Weekly backup check",
+      "description": "Verify all automated backups completed successfully",
+      "status": "backlog",
+      "isTemplate": false,
+      "project": "devops",
+      "tags": [
+        "devops",
+        "maintenance"
+      ],
+      "subtasks": [
+        {
+          "id": "sub_1778817563989_ifh8x894r",
+          "title": "Check database backups",
+          "done": false
+        },
+        {
+          "id": "sub_1778817563989_ekn9ftbtn",
+          "title": "Verify file storage sync",
+          "done": false
+        },
+        {
+          "id": "sub_1778817563989_5eubcrgx5",
+          "title": "Test restore procedure",
+          "done": false
+        }
+      ],
+      "priority": "high",
+      "createdAt": "2026-05-15T03:59:23.989Z",
+      "createdFromTemplate": "task_p01"
     }
   ],
   "projects": [
